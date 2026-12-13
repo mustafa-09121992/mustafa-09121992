@@ -16,6 +16,7 @@ Everything in this portfolio is engineered with clean architecture (`ARCHITECTUR
 | [**`faultline`**](https://github.com/mustafa-09121992/faultline) | Local chaos engineering reverse proxy for API & webhook resilience testing | Latency jitter, HTTP 429 + `Retry-After`, HTTP 503 outages, mid-stream drops, JSON schema drift, live `/_faultline/` Control Dashboard |
 | [**`diffguard`**](https://github.com/mustafa-09121992/diffguard) | Data diff & natural-language-to-SQL database migration verifier | Null-spike, truncation & numeric-drift profiling, deterministic + optional Ollama NL-to-SQL compiler with strict read-only SQL guardrails, HTML report |
 | [**`ast-merge`**](https://github.com/mustafa-09121992/ast-merge) | AST-level semantic Git merge driver & conflict resolver | 3-way Python AST & JSON structural merging, format-equivalence fast path, recursive class-member merge, static call-graph context, opt-in fail-closed Ollama fallback |
+| [**`deadcode-reaper`**](https://github.com/mustafa-09121992/deadcode-reaper) | Automated dead code & dependency bloat reaper | Static AST call-graph + `sys.monitoring`/`settrace` runtime tracing in SQLite WAL, PyPI import-alias audit, safe AST-span patcher with `--verify` auto-rollback |
 
 ---
 
